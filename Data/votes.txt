@@ -1,0 +1,92 @@
+1432|2|President
+1432|4|Vice President
+1432|7|Secretary
+1432|10|Treasurer
+7621|1|President
+7621|5|Vice President
+7621|8|Secretary
+7621|10|Treasurer
+2917|1|President
+2917|4|Vice President
+2917|7|Secretary
+2917|10|Treasurer
+9372|3|President
+9372|5|Vice President
+9372|7|Secretary
+9372|12|Treasurer
+2718|1|President
+2718|4|Vice President
+2718|8|Secretary
+2718|12|Treasurer
+9237|3|President
+9237|4|Vice President
+9237|8|Secretary
+9237|10|Treasurer
+2571|3|President
+2571|4|Vice President
+2571|8|Secretary
+2571|11|Treasurer
+9727|3|President
+9727|4|Vice President
+9727|7|Secretary
+9727|10|Treasurer
+2861|1|President
+2861|6|Vice President
+2861|9|Secretary
+2861|11|Treasurer
+7291|3|President
+7291|5|Vice President
+7291|7|Secretary
+7291|10|Treasurer
+2819|2|President
+2819|4|Vice President
+2819|8|Secretary
+2819|11|Treasurer
+6288|1|President
+6288|4|Vice President
+6288|8|Secretary
+6288|11|Treasurer
+5282|2|President
+5282|4|Vice President
+5282|7|Secretary
+5282|10|Treasurer
+8652|3|President
+8652|6|Vice President
+8652|8|Secretary
+8652|10|Treasurer
+2734|3|President
+2734|4|Vice President
+2734|7|Secretary
+2734|10|Treasurer
+5171|3|President
+5171|5|Vice President
+5171|8|Secretary
+5171|11|Treasurer
+2681|1|President
+2681|6|Vice President
+2681|7|Secretary
+2681|10|Treasurer
+2619|1|President
+2619|4|Vice President
+2619|7|Secretary
+2619|10|Treasurer
+2977|1|President
+2977|4|Vice President
+2977|7|Secretary
+2977|10|Treasurer
+2893|1|President
+2893|4|Vice President
+2893|7|Secretary
+2893|10|Treasurer
+2524|2|President
+2345|1|President
+2345|6|Vice President
+2345|7|Secretary
+2345|10|Treasurer
+2524|5|Vice President
+2524|9|Secretary
+2524|12|Treasurer
+8276|1|President
+8276|4|Vice President
+8276|7|Secretary
+8276|10|Treasurer

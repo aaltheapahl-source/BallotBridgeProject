@@ -1,0 +1,12 @@
+1|Adrian Reyes|President|Aims to strengthen student leadership and create meaningful opportunities for students.|11
+2|Bianca Santos|President|Promotes student involvement, inclusivity, and collaborative decision-making.|4
+3|Carlos Mendoza|President|Committed to improving student activities and representing student concerns.|8
+4|Daniel Cruz|Vice President|Dedicated to improving student services and communication.|14
+5|Ella Garcia|Vice President|Wants to encourage student participation and teamwork.|5
+6|Francis Lim|Vice President|Committed to supporting student organizations.|4
+7|Gabrielle Flores|Secretary|Values organization and transparent documentation.|13
+8|Hannah Torres|Secretary|Aims to improve records management and communication.|8
+9|Ivan Ramos|Secretary|Interested in maintaining accurate student records.|2
+10|Julia Navarro|Treasurer|Promotes responsible financial management.|15
+11|Kyle Bautista|Treasurer|Wants to maintain transparent financial records.|5
+12|Lara Villanueva|Treasurer|Committed to accountability in handling funds.|3

@@ -1,0 +1,38 @@
+Admin|admin|admin123|Organization President|
+Officer|officer|officer123|Election Officer|
+Adviser|adviser|adviser123|Election Adviser|
+Student|student01|student123|maya|1432
+Student|student02|student123|john|7621
+Student|student03|student123|mary|9237
+Student|student04|student123|leon|2917
+Student|student05|student123|eric|9372
+Student|student06|student123|mike|2571
+Student|student07|student123|kyle|2718
+Student|student08|student123|anya|9727
+Student|student10|student123|lyle|2861
+Student|student11|student123|kris|7291
+Student|student12|student123|gary|2819
+Student|student09|student123|kell|6288
+Student|student13|student123|carl|5282
+Student|student14|student123|tomm|8652
+Student|student15|student123|sam|2734
+Student|student16|student123|ryle|5171
+Student|student17|student123|nics|2681
+Student|student18|student123|olive|2619
+Student|student19|student123|terry|2977
+Student|student20|student123|cole|2893
+Student|student21|student123|eia|2524
+Candidate|Adrian Reyes|Adrian123|Adrian Reyes|1
+Candidate|Bianca Santos|Bianca123|Bianca Santos|2
+Candidate|Carlos Mendoza|Carlos123|Carlos Mendoza|3
+Candidate|Daniel Cruz|Daniel123|Daniel Cruz|4
+Candidate|Ella Garcia|Ella123|Ella Garcia|5
+Candidate|Francis Lim|Francis|Francis Lim|6
+Candidate|Gabrielle Flores|Gabrielle123|Gabrielle Flores|7
+Candidate|Hannah Torres|Hannah123|Hannah Torres|8
+Candidate|Ivan Ramos|Ivan123|Ivan Ramos|9
+Candidate|Julia Navarro|Julia123|Julia Navarro|10
+Candidate|Kyle Bautista|Kyle123|Kyle Bautista|11
+Student|student22|student123|myca|2345
+Student|student23|student123|Sophie|8276
+Student|student25|student123|cam|2910

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "BallotBridge": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

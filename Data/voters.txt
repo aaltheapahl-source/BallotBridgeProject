@@ -1,0 +1,24 @@
+1432|maya|President;Vice President;Secretary;Treasurer
+7621|john|President;Vice President;Secretary;Treasurer
+9237|mary|President;Vice President;Secretary;Treasurer
+2917|leon|President;Vice President;Secretary;Treasurer
+9372|eric|President;Vice President;Secretary;Treasurer
+2571|mike|President;Vice President;Secretary;Treasurer
+2718|kyle|President;Vice President;Secretary;Treasurer
+9727|anya|President;Vice President;Secretary;Treasurer
+2861|lyle|President;Vice President;Secretary;Treasurer
+7291|kris|President;Vice President;Secretary;Treasurer
+2819|gary|President;Vice President;Secretary;Treasurer
+6288|kell|President;Vice President;Secretary;Treasurer
+5282|carl|President;Vice President;Secretary;Treasurer
+8652|tomm|President;Vice President;Secretary;Treasurer
+2734|sam|President;Vice President;Secretary;Treasurer
+5171|ryle|President;Vice President;Secretary;Treasurer
+2681|nics|President;Vice President;Secretary;Treasurer
+2619|olive|President;Vice President;Secretary;Treasurer
+2977|terry|President;Vice President;Secretary;Treasurer
+2893|cole|President;Vice President;Secretary;Treasurer
+2524|eia|President;Vice President;Secretary;Treasurer
+2345|myca|President;Vice President;Secretary;Treasurer
+8276|Sophie|President;Vice President;Secretary;Treasurer
+2910|cam|
