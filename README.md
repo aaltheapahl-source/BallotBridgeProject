@@ -3,7 +3,6 @@
 A C# console election system for school organizations. Students, candidates, officers, an adviser and an admin each log in to their own menu. Students vote position by position, and everyone can view results and statistics.
 
 Built with C# (.NET 10) and [Spectre.Console](https://spectreconsole.net/) for the interface. Final project for CPE / OOP1.
-
 ## Features
 
 - Role-based login: Admin, Officer, Adviser, Student and Candidate
